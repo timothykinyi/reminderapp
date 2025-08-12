@@ -1,0 +1,16 @@
+
+Open android/app/src/main/AndroidManifest.xml.
+
+Add the following permissions just before the <application> tag:
+
+XML
+
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+<uses-permission android:name="android.permission.VIBRATE" />
+<uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+Inside the <application> tag, add this block for the Push Notification service:
+
+XML
+
+<service android:name="com.dieam.reactnativepushnotification.modules.RNPushNotificationListenerService" android:exported="false" android:enabled="true" />
+iOS Setup

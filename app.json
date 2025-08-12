@@ -1,0 +1,69 @@
+{
+  "expo": {
+    "name": "With_U",
+    "slug": "WithUApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.ico",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1b1124"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1b1124"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.kinyijr.WithUApp",
+      "permissions": [
+        "RECEIVE_BOOT_COMPLETED",
+        "FOREGROUND_SERVICE",
+        "VIBRATE",
+        "WAKE_LOCK",
+        "com.android.alarm.permission.SET_ALARM",
+        "POST_NOTIFICATIONS",
+        "ACCESS_BACKGROUND_LOCATION",
+        "USE_FULL_SCREEN_INTENT"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ce695ee0-a2e4-4ba0-8977-675578b3338b"
+      }
+    },
+    "plugins": [
+      "expo-audio",
+      [
+        "expo-notifications",
+        {
+          "androidMode": "alarm",
+          "sounds": ["./assets/alarm.wav"]
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "dependencies": [
+              "implementation 'androidx.core:core:1.13.1'"
+            ]
+          }
+        }
+      ],
+      "expo-updates"
+    ],
+    "updates": {
+      "url": "https://u.expo.dev/ce695ee0-a2e4-4ba0-8977-675578b3338b"
+    },
+    "runtimeVersion": "1.0.0"
+  }
+}
